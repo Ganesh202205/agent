@@ -1,0 +1,15 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+langsmith
+qdrant-client
+streamlit
+numpy
+pypdf
+python-dotenv
+requests
+pytest
+pytest-mock
+pdfplumber
